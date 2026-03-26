@@ -1,0 +1,17 @@
+modem:
+  type: zte                 # "zte" para ZTE MF937, "at" para modem serial
+
+  # ZTE MF937 (activo ahora)
+  host: "192.168.0.1"
+  password: "asdfmovie5"         # contraseña del panel web del ZTE
+  poll_interval: 3          # segundos entre consultas de SMS
+
+  # AT serial (para cuando tengas el modem 4G)
+  # port: /dev/ttyUSB2
+  # baud_rate: 115200
+
+whatsapp:
+  db_path: hermes.db
+
+gateway:
+  my_number: "+56983485458"  # tu número personal (dumbphone)
